@@ -1,4 +1,4 @@
-\house-prices-advanced-regression-techniques
-
-test.csv
 train.csv
+test.csv
+house-prices-advanced-regression-techniques/
+*.csv
